@@ -35,7 +35,7 @@ export default async function UsersSettingsPage() {
     .from("invitations")
     .select("id, email, role, created_at, expires_at")
     .eq("org_id", profile.org_id)
-    .eq("is_used", false)
+    .is("accepted_at", null)
     .order("created_at", { ascending: false })
 
   return (

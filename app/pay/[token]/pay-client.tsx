@@ -28,14 +28,19 @@ export default function PayPageClient({ invoice, org }: PayPageProps) {
     setLoading(true)
     setError("")
     try {
-      const res = await fetch(`/api/v1/billing/invoices/${invoice.id}/pay`, {
+      const res = await fetch(`/api/v1/billing/invoices/${invoice.id}`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ invoice_id: invoice.id }),
       })
       if (!res.ok) {
         const data = await res.json()
-        throw new Error(data.error ?? "Payment failed")
+        if (res.status === 503) {
+          setError("Online payment is not configured yet. Please contact the school to arrange payment by phone or in person.")
+        } else {
+          throw new Error(data.error ?? "Payment failed")
+        }
+        return
       }
       const { url } = await res.json()
       if (url) {

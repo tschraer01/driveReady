@@ -94,14 +94,14 @@ export default function EnrollStudentForm({
         )}
 
         {/* Step 0: Student Info */}
-        {step === 0 && (
+        <div className={step === 0 ? "" : "hidden"}>
           <div className="space-y-4">
             <h2 className="text-lg font-semibold">Student Information</h2>
             <div className="grid grid-cols-2 gap-4">
-              <Input label="First Name" name="first_name" required />
-              <Input label="Last Name" name="last_name" required />
+              <Input label="First Name" name="first_name" required={step === 0} />
+              <Input label="Last Name" name="last_name" required={step === 0} />
             </div>
-            <Input label="Email Address" name="email" type="email" required />
+            <Input label="Email Address" name="email" type="email" required={step === 0} />
             <Input label="Phone Number" name="phone" type="tel" />
             <Input label="Date of Birth" name="date_of_birth" type="date" />
             <Input label="Address" name="address" />
@@ -117,23 +117,23 @@ export default function EnrollStudentForm({
               <Input label="ZIP" name="zip" className="col-span-1" />
             </div>
           </div>
-        )}
+        </div>
 
         {/* Step 1: Enrollment */}
-        {step === 1 && (
+        <div className={step === 1 ? "" : "hidden"}>
           <div className="space-y-4">
             <h2 className="text-lg font-semibold">Enrollment Details</h2>
             <Select
               label="Training Package"
               name="package_id"
-              required
+              required={step === 1}
               options={packages.map((p) => ({
                 value: p.id,
                 label: `${p.name} — ${p.total_hours}h ($${(p.price_cents / 100).toFixed(0)})`,
               }))}
               placeholder="Select a package"
             />
-            <Input label="Enrollment Date" name="enrollment_date" type="date" required />
+            <Input label="Enrollment Date" name="enrollment_date" type="date" required={step === 1} />
             <Input
               label="Permit Number (optional)"
               name="permit_number"
@@ -145,10 +145,10 @@ export default function EnrollStudentForm({
               type="date"
             />
           </div>
-        )}
+        </div>
 
         {/* Step 2: Guardian */}
-        {step === 2 && (
+        <div className={step === 2 ? "" : "hidden"}>
           <div className="space-y-4">
             <h2 className="text-lg font-semibold">Guardian / Parent (Optional)</h2>
             <p className="text-sm text-muted-foreground">
@@ -171,7 +171,7 @@ export default function EnrollStudentForm({
               placeholder="Select relationship"
             />
           </div>
-        )}
+        </div>
 
         {/* Navigation */}
         <div className="flex justify-between mt-8">

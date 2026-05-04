@@ -20,7 +20,7 @@ const ROUTE_TYPES = [
 export default async function NewSessionPage({
   searchParams,
 }: {
-  searchParams: { student?: string }
+  searchParams: Promise<{ student?: string }>
 }) {
   const supabase = await createClient()
   const {
@@ -36,6 +36,7 @@ export default async function NewSessionPage({
   if (!profile) redirect("/login")
 
   const { org_id: orgId } = profile
+  const { student: defaultStudent } = await searchParams
 
   const [{ data: students }, { data: instructors }, { data: vehicles }] = await Promise.all([
     supabase
@@ -83,7 +84,7 @@ export default async function NewSessionPage({
           }))}
           vehicles={vehicles ?? []}
           routeTypes={ROUTE_TYPES}
-          defaultStudentId={searchParams.student ?? ""}
+          defaultStudentId={defaultStudent ?? ""}
         />
       </div>
     </div>
