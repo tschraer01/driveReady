@@ -62,7 +62,7 @@ export type UserRoleUpdate = Partial<UserRoleInsert>
 export type InvitationRow = {
   id: string; org_id: string; email: string; role: UserRole; token: string
   first_name: string | null; last_name: string | null
-  invited_by: string | null; accepted_at: string | null; is_used: boolean | null
+  invited_by: string | null; accepted_at: string | null
   expires_at: string; created_at: string
 }
 export type InvitationInsert = Omit<InvitationRow, "id" | "created_at"> & { id?: string }

@@ -1,6 +1,6 @@
 "use server"
 
-import { createClient } from "@/lib/supabase/server"
+import { createClient, createServiceClient } from "@/lib/supabase/server"
 import { redirect } from "next/navigation"
 
 export type InviteState = {
@@ -30,9 +30,10 @@ export async function acceptInvitation(
   }
 
   const supabase = await createClient()
+  // Use service role so unauthenticated users can validate their token
+  const serviceClient = await createServiceClient()
 
-  // Re-validate token
-  const { data: invitation, error: inviteError } = await supabase
+  const { data: invitation, error: inviteError } = await serviceClient
     .from("invitations")
     .select("id, email, role, org_id, expires_at, accepted_at")
     .eq("token", token)
@@ -62,10 +63,6 @@ export async function acceptInvitation(
 
   if (!signUpData.user) return { error: "Failed to create account. Please try again." }
 
-  // Create users profile record using service role to bypass RLS
-  const { createServiceClient } = await import("@/lib/supabase/server")
-  const serviceClient = await createServiceClient()
-
   const { error: profileError } = await serviceClient.from("users").insert({
     id: signUpData.user.id,
     org_id: invitation.org_id,
@@ -79,14 +76,12 @@ export async function acceptInvitation(
 
   if (profileError) return { error: "Failed to create user profile. Contact support." }
 
-  // Assign role
   await serviceClient.from("user_roles").insert({
     user_id: signUpData.user.id,
     org_id: invitation.org_id,
     role: invitation.role,
   })
 
-  // Mark invitation as accepted
   await serviceClient
     .from("invitations")
     .update({ accepted_at: new Date().toISOString() })

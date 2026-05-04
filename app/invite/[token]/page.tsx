@@ -1,4 +1,4 @@
-import { createClient } from "@/lib/supabase/server"
+import { createServiceClient } from "@/lib/supabase/server"
 import { notFound } from "next/navigation"
 import InviteForm from "./invite-form"
 
@@ -8,7 +8,8 @@ interface Props {
 
 export default async function InvitePage({ params }: Props) {
   const { token } = await params
-  const supabase = await createClient()
+  // Use service client so unauthenticated users can look up their invite by token
+  const supabase = await createServiceClient()
 
   const { data: invitation, error } = await supabase
     .from("invitations")

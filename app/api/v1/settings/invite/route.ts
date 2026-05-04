@@ -27,7 +27,6 @@ export async function POST(req: NextRequest) {
       token: crypto.randomUUID(),
       expires_at: new Date(Date.now() + 7 * 24 * 60 * 60 * 1000).toISOString(),
       accepted_at: null,
-      is_used: false,
     })
     .select()
     .single()
@@ -47,7 +46,7 @@ export async function POST(req: NextRequest) {
       html: `
         <h2>You're invited!</h2>
         <p>Click the link below to accept your invitation and set up your account:</p>
-        <a href="${appUrl}/auth/accept-invite?token=${invite.token}">Accept Invitation</a>
+        <a href="${appUrl}/invite/${invite.token}">Accept Invitation</a>
         <p>This link expires in 7 days.</p>
       `,
     })
