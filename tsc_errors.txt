@@ -1,0 +1,219 @@
+app/(admin)/billing/invoices/[id]/page.tsx(38,31): error TS2339: Property 'invoice_number' does not exist on type 'never'.
+app/(admin)/billing/invoices/[id]/page.tsx(38,57): error TS2339: Property 'id' does not exist on type 'never'.
+app/(admin)/billing/invoices/[id]/page.tsx(40,32): error TS2339: Property 'status' does not exist on type 'never'.
+app/(admin)/billing/invoices/[id]/page.tsx(50,37): error TS2339: Property 'students' does not exist on type 'never'.
+app/(admin)/billing/invoices/[id]/page.tsx(50,59): error TS2339: Property 'students' does not exist on type 'never'.
+app/(admin)/billing/invoices/[id]/page.tsx(50,90): error TS2339: Property 'students' does not exist on type 'never'.
+app/(admin)/billing/invoices/[id]/page.tsx(51,35): error TS2339: Property 'students' does not exist on type 'never'.
+app/(admin)/billing/invoices/[id]/page.tsx(52,37): error TS2339: Property 'btw_packages' does not exist on type 'never'.
+app/(admin)/billing/invoices/[id]/page.tsx(53,41): error TS2339: Property 'amount' does not exist on type 'never'.
+app/(admin)/billing/invoices/[id]/page.tsx(54,38): error TS2339: Property 'due_date' does not exist on type 'never'.
+app/(admin)/billing/invoices/[id]/page.tsx(54,66): error TS2339: Property 'due_date' does not exist on type 'never'.
+app/(admin)/billing/invoices/[id]/page.tsx(55,39): error TS2339: Property 'paid_date' does not exist on type 'never'.
+app/(admin)/billing/invoices/[id]/page.tsx(55,68): error TS2339: Property 'paid_date' does not exist on type 'never'.
+app/(admin)/billing/invoices/[id]/page.tsx(56,46): error TS2339: Property 'created_at' does not exist on type 'never'.
+app/(admin)/billing/invoices/[id]/page.tsx(70,22): error TS2339: Property 'status' does not exist on type 'never'.
+app/(admin)/billing/invoices/[id]/page.tsx(72,25): error TS2322: Type '{ children: Element; asChild: true; className: string; variant: "outline"; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+  Property 'asChild' does not exist on type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+app/(admin)/billing/invoices/[id]/page.tsx(73,47): error TS2339: Property 'id' does not exist on type 'never'.
+app/(admin)/billing/invoices/[id]/page.tsx(78,25): error TS2322: Type '{ children: Element; asChild: true; className: string; variant: "outline"; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+  Property 'asChild' does not exist on type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+app/(admin)/billing/invoices/[id]/page.tsx(79,67): error TS2339: Property 'id' does not exist on type 'never'.
+app/(admin)/billing/invoices/[id]/page.tsx(85,22): error TS2339: Property 'status' does not exist on type 'never'.
+app/(admin)/billing/invoices/[id]/page.tsx(86,65): error TS2339: Property 'id' does not exist on type 'never'.
+app/(admin)/billing/invoices/[id]/page.tsx(94,22): error TS2339: Property 'stripe_payment_intent_id' does not exist on type 'never'.
+app/(admin)/billing/invoices/[id]/page.tsx(96,37): error TS2339: Property 'stripe_payment_intent_id' does not exist on type 'never'.
+app/(admin)/billing/invoices/page.tsx(53,32): error TS2345: Argument of type 'string' is not assignable to parameter of type 'NonNullable<InvoiceStatus>'.
+app/(admin)/billing/packages/[id]/page.tsx(5,31): error TS2307: Cannot find module '../../actions' or its corresponding type declarations.
+app/(admin)/billing/packages/[id]/page.tsx(24,19): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+app/(admin)/billing/packages/[id]/page.tsx(34,24): error TS2322: Type '{ id: string; org_id: string; name: string; description: string | null; total_hours: number; classroom_hours: number; price_cents: number; price: number; is_active: boolean; created_at: string; updated_at: string; }' is not assignable to type 'Package'.
+  Types of property 'description' are incompatible.
+    Type 'string | null' is not assignable to type 'string | undefined'.
+      Type 'null' is not assignable to type 'string | undefined'.
+app/(admin)/billing/packages/actions.ts(36,5): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: RejectExcessProperties<BtwPackageInsert, BtwPackageInsert>, options?: { count?: "exact" | "planned" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<...>', gave the following error.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+  Overload 2 of 2, '(values: RejectExcessProperties<BtwPackageInsert, BtwPackageInsert>[], options?: { count?: "exact" | "planned" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<...>', gave the following error.
+    Object literal may only specify known properties, and 'org_id' does not exist in type 'RejectExcessProperties<BtwPackageInsert, BtwPackageInsert>[]'.
+app/(admin)/billing/packages/actions.ts(82,19): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+app/(admin)/billing/packages/page.tsx(48,19): error TS2322: Type '{ children: Element; asChild: true; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+  Property 'asChild' does not exist on type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+app/(admin)/billing/packages/page.tsx(64,23): error TS2322: Type '{ children: Element; asChild: true; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+  Property 'asChild' does not exist on type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+app/(admin)/billing/packages/page.tsx(83,19): error TS2352: Conversion of type 'SelectQueryError<"column 'sort_order' does not exist on 'btw_packages'.">[]' to type 'PackageRow[]' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type '{ error: true; } & String' is missing the following properties from type 'PackageRow': id, name, description, price_cents, and 4 more.
+app/(admin)/schedule/page.tsx(93,19): error TS2322: Type '{ children: Element; asChild: true; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+  Property 'asChild' does not exist on type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+app/(admin)/sessions/[id]/page.tsx(42,21): error TS2339: Property 'students' does not exist on type 'never'.
+app/(admin)/sessions/[id]/page.tsx(43,27): error TS2339: Property 'students' does not exist on type 'never'.
+app/(admin)/sessions/[id]/page.tsx(43,57): error TS2339: Property 'students' does not exist on type 'never'.
+app/(admin)/sessions/[id]/page.tsx(46,31): error TS2339: Property 'status' does not exist on type 'never'.
+app/(admin)/sessions/[id]/page.tsx(49,28): error TS2339: Property 'scheduled_start' does not exist on type 'never'.
+app/(admin)/sessions/[id]/page.tsx(64,39): error TS2339: Property 'instructors' does not exist on type 'never'.
+app/(admin)/sessions/[id]/page.tsx(64,70): error TS2339: Property 'instructors' does not exist on type 'never'.
+app/(admin)/sessions/[id]/page.tsx(64,109): error TS2339: Property 'instructors' does not exist on type 'never'.
+app/(admin)/sessions/[id]/page.tsx(65,36): error TS2339: Property 'vehicles' does not exist on type 'never'.
+app/(admin)/sessions/[id]/page.tsx(66,39): error TS2339: Property 'route_type' does not exist on type 'never'.
+app/(admin)/sessions/[id]/page.tsx(67,43): error TS2339: Property 'scheduled_start' does not exist on type 'never'.
+app/(admin)/sessions/[id]/page.tsx(68,41): error TS2339: Property 'scheduled_end' does not exist on type 'never'.
+app/(admin)/sessions/[id]/page.tsx(69,41): error TS2339: Property 'actual_hours' does not exist on type 'never'.
+app/(admin)/sessions/[id]/page.tsx(69,66): error TS2339: Property 'actual_hours' does not exist on type 'never'.
+app/(admin)/sessions/[id]/page.tsx(70,43): error TS2339: Property 'pickup_address' does not exist on type 'never'.
+app/(admin)/sessions/[id]/page.tsx(84,19): error TS2322: Type '(_prevState: { error?: string | undefined; }, formData: FormData) => Promise<{ error: string; }>' is not assignable to type 'string | ((formData: FormData) => void | Promise<void>) | undefined'.
+  Type '(_prevState: { error?: string | undefined; }, formData: FormData) => Promise<{ error: string; }>' is not assignable to type '(formData: FormData) => void | Promise<void>'.
+    Target signature provides too few arguments. Expected 2 or more, but got 1.
+app/(admin)/sessions/[id]/page.tsx(85,67): error TS2339: Property 'id' does not exist on type 'never'.
+app/(admin)/sessions/[id]/page.tsx(90,40): error TS2339: Property 'status' does not exist on type 'never'.
+app/(admin)/sessions/[id]/page.tsx(106,40): error TS2339: Property 'actual_hours' does not exist on type 'never'.
+app/(admin)/sessions/[id]/page.tsx(114,40): error TS2339: Property 'notes' does not exist on type 'never'.
+app/(admin)/sessions/new/actions.ts(45,7): error TS2769: No overload matches this call.
+  Overload 2 of 2, '(values: RejectExcessProperties<LessonInsert, LessonInsert>[], options?: { count?: "exact" | "planned" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<...>', gave the following error.
+    Object literal may only specify known properties, and 'org_id' does not exist in type 'RejectExcessProperties<LessonInsert, LessonInsert>[]'.
+app/(admin)/sessions/new/actions.ts(106,15): error TS2322: Type 'string' is not assignable to type 'LessonStatus | undefined'.
+app/(admin)/sessions/page.tsx(65,19): error TS2322: Type '{ children: Element; asChild: true; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+  Property 'asChild' does not exist on type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+app/(admin)/sessions/page.tsx(107,23): error TS2322: Type '{ children: Element; asChild: true; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+  Property 'asChild' does not exist on type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+app/(admin)/students/[id]/page.tsx(74,55): error TS2339: Property 'status' does not exist on type 'never'.
+app/(admin)/students/[id]/page.tsx(75,33): error TS2339: Property 'btw_packages' does not exist on type 'never'.
+app/(admin)/students/[id]/page.tsx(107,21): error TS2322: Type '{ children: Element; asChild: true; variant: "outline"; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+  Property 'asChild' does not exist on type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+app/(admin)/students/[id]/page.tsx(110,21): error TS2322: Type '{ children: Element; asChild: true; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+  Property 'asChild' does not exist on type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+app/(admin)/students/[id]/page.tsx(130,37): error TS2339: Property 'total_hours_completed' does not exist on type 'never'.
+app/(admin)/students/[id]/page.tsx(136,37): error TS2339: Property 'classroom_hours_completed' does not exist on type 'never'.
+app/(admin)/students/[id]/page.tsx(141,71): error TS2339: Property 'status' does not exist on type 'never'.
+app/(admin)/students/[id]/page.tsx(153,45): error TS2339: Property 'total_hours_completed' does not exist on type 'never'.
+app/(admin)/students/[id]/page.tsx(168,47): error TS2339: Property 'total_hours_completed' does not exist on type 'never'.
+app/(admin)/students/[id]/page.tsx(186,23): error TS2322: Type '{ children: Element; asChild: true; variant: "outline"; size: "sm"; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+  Property 'asChild' does not exist on type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+app/(admin)/students/[id]/page.tsx(271,30): error TS2345: Argument of type '(g: { id: string; first_name: string; last_name: string; email: string; phone: string | null; relationship: string; }) => JSX.Element' is not assignable to parameter of type '(value: { id: string; first_name: string; last_name: string; email: string; phone: string | null; relationship: string | null; }, index: number, array: { id: string; first_name: string; last_name: string; email: string; phone: string | null; relationship: string | null; }[]) => Element'.
+  Types of parameters 'g' and 'value' are incompatible.
+    Type '{ id: string; first_name: string; last_name: string; email: string; phone: string | null; relationship: string | null; }' is not assignable to type '{ id: string; first_name: string; last_name: string; email: string; phone: string | null; relationship: string; }'.
+      Types of property 'relationship' are incompatible.
+        Type 'string | null' is not assignable to type 'string'.
+          Type 'null' is not assignable to type 'string'.
+app/(admin)/students/new/actions.ts(53,6): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: RejectExcessProperties<StudentInsert, StudentInsert>, options?: { count?: "exact" | "planned" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<...>', gave the following error.
+    Type 'string | null' is not assignable to type 'string'.
+      Type 'null' is not assignable to type 'string'.
+  Overload 2 of 2, '(values: RejectExcessProperties<StudentInsert, StudentInsert>[], options?: { count?: "exact" | "planned" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<...>', gave the following error.
+    Object literal may only specify known properties, and 'org_id' does not exist in type 'RejectExcessProperties<StudentInsert, StudentInsert>[]'.
+app/(admin)/students/new/actions.ts(73,69): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: RejectExcessProperties<EnrollmentInsert, EnrollmentInsert>, options?: { count?: "exact" | "planned" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<...>', gave the following error.
+    Type 'string | null' is not assignable to type 'string'.
+      Type 'null' is not assignable to type 'string'.
+  Overload 2 of 2, '(values: RejectExcessProperties<EnrollmentInsert, EnrollmentInsert>[], options?: { count?: "exact" | "planned" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<...>', gave the following error.
+    Object literal may only specify known properties, and 'org_id' does not exist in type 'RejectExcessProperties<EnrollmentInsert, EnrollmentInsert>[]'.
+app/(admin)/students/new/actions.ts(92,38): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: RejectExcessProperties<GuardianInsert, GuardianInsert>, options?: { count?: "exact" | "planned" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<...>', gave the following error.
+    Argument of type '{ student_id: string; org_id: string; first_name: string; last_name: string; email: string; phone: string | null; relationship: string; }' is not assignable to parameter of type 'RejectExcessProperties<GuardianInsert, GuardianInsert>'.
+      Type '{ student_id: string; org_id: string; first_name: string; last_name: string; email: string; phone: string | null; relationship: string; }' is missing the following properties from type 'Omit<GuardianRow, "created_at" | "updated_at" | "id">': user_id, receives_reminders
+  Overload 2 of 2, '(values: RejectExcessProperties<GuardianInsert, GuardianInsert>[], options?: { count?: "exact" | "planned" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<...>', gave the following error.
+    Object literal may only specify known properties, and 'student_id' does not exist in type 'RejectExcessProperties<GuardianInsert, GuardianInsert>[]'.
+app/(admin)/students/page.tsx(79,19): error TS2322: Type '{ children: Element; asChild: true; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+  Property 'asChild' does not exist on type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+app/(admin)/students/page.tsx(138,25): error TS2322: Type '{ children: Element; asChild: true; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+  Property 'asChild' does not exist on type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+app/api/v1/billing/invoices/[id]/route.ts(18,19): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+app/api/v1/billing/invoices/[id]/route.ts(42,18): error TS2348: Value of type 'typeof Stripe' is not callable. Did you mean to include 'new'?
+app/api/v1/billing/invoices/[id]/route.ts(50,40): error TS2339: Property 'btw_packages' does not exist on type 'never'.
+app/api/v1/billing/invoices/[id]/route.ts(51,30): error TS2339: Property 'amount' does not exist on type 'never'.
+app/api/v1/billing/webhooks/stripe/route.ts(10,18): error TS2348: Value of type 'typeof Stripe' is not callable. Did you mean to include 'new'?
+app/api/v1/certificates/route.ts(11,16): error TS2339: Property 'role' does not exist on type 'SelectQueryError<"column 'role' does not exist on 'users'.">'.
+app/api/v1/certificates/route.ts(23,6): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: RejectExcessProperties<DmvCertificateInsert, DmvCertificateInsert>, options?: { count?: "exact" | "planned" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<...>', gave the following error.
+    Argument of type '{ org_id: any; enrollment_id: any; student_id: any; cert_number: string; status: "issued"; issued_date: string; issued_by: string; }' is not assignable to parameter of type 'RejectExcessProperties<DmvCertificateInsert, DmvCertificateInsert>'.
+      Type '{ org_id: any; enrollment_id: any; student_id: any; cert_number: string; status: "issued"; issued_date: string; issued_by: string; }' is missing the following properties from type 'Omit<DmvCertificateRow, "created_at" | "updated_at" | "id">': instructor_id, state_code, form_name, hours_completed, and 8 more.
+  Overload 2 of 2, '(values: RejectExcessProperties<DmvCertificateInsert, DmvCertificateInsert>[], options?: { count?: "exact" | "planned" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<...>', gave the following error.
+    Object literal may only specify known properties, and 'org_id' does not exist in type 'RejectExcessProperties<DmvCertificateInsert, DmvCertificateInsert>[]'.
+app/api/v1/certificates/route.ts(24,23): error TS2339: Property 'org_id' does not exist on type 'SelectQueryError<"column 'role' does not exist on 'users'.">'.
+app/api/v1/cron/compliance-alerts/route.ts(20,28): error TS2339: Property 'users' does not exist on type 'never'.
+app/api/v1/cron/compliance-alerts/route.ts(26,87): error TS2339: Property 'license_expiry' does not exist on type 'never'.
+app/api/v1/cron/lesson-reminders/route.ts(25,30): error TS2339: Property 'students' does not exist on type 'never'.
+app/api/v1/cron/lesson-reminders/route.ts(28,39): error TS2339: Property 'scheduled_start' does not exist on type 'never'.
+app/api/v1/sessions/[id]/route.ts(22,19): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+app/api/v1/sessions/[id]/route.ts(60,19): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+app/api/v1/sessions/route.ts(17,19): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+app/api/v1/settings/branding/route.ts(10,16): error TS2339: Property 'role' does not exist on type 'SelectQueryError<"column 'role' does not exist on 'users'.">'.
+app/api/v1/settings/branding/route.ts(22,23): error TS2339: Property 'org_id' does not exist on type 'SelectQueryError<"column 'role' does not exist on 'users'.">'.
+app/api/v1/settings/invite/route.ts(11,16): error TS2339: Property 'role' does not exist on type 'SelectQueryError<"column 'role' does not exist on 'users'.">'.
+app/api/v1/settings/invite/route.ts(19,6): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: RejectExcessProperties<InvitationInsert, InvitationInsert>, options?: { count?: "exact" | "planned" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<...>', gave the following error.
+    Argument of type '{ org_id: any; email: any; role: any; first_name: any; last_name: any; invited_by: string; token: string; expires_at: string; }' is not assignable to parameter of type 'RejectExcessProperties<InvitationInsert, InvitationInsert>'.
+      Type '{ org_id: any; email: any; role: any; first_name: any; last_name: any; invited_by: string; token: string; expires_at: string; }' is missing the following properties from type 'Omit<InvitationRow, "id" | "created_at">': accepted_at, is_used
+  Overload 2 of 2, '(values: RejectExcessProperties<InvitationInsert, InvitationInsert>[], options?: { count?: "exact" | "planned" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<...>', gave the following error.
+    Object literal may only specify known properties, and 'org_id' does not exist in type 'RejectExcessProperties<InvitationInsert, InvitationInsert>[]'.
+app/api/v1/settings/invite/route.ts(20,23): error TS2339: Property 'org_id' does not exist on type 'SelectQueryError<"column 'role' does not exist on 'users'.">'.
+app/api/v1/settings/notifications/route.ts(10,16): error TS2339: Property 'role' does not exist on type 'SelectQueryError<"column 'role' does not exist on 'users'.">'.
+app/api/v1/settings/notifications/route.ts(17,31): error TS2339: Property 'org_id' does not exist on type 'SelectQueryError<"column 'role' does not exist on 'users'.">'.
+app/api/v1/settings/school/route.ts(10,16): error TS2339: Property 'role' does not exist on type 'SelectQueryError<"column 'role' does not exist on 'users'.">'.
+app/api/v1/settings/school/route.ts(27,23): error TS2339: Property 'org_id' does not exist on type 'SelectQueryError<"column 'role' does not exist on 'users'.">'.
+app/api/v1/students/[id]/route.ts(22,19): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+app/api/v1/students/[id]/route.ts(43,19): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+app/api/v1/students/route.ts(19,19): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+app/api/v1/students/route.ts(23,32): error TS2345: Argument of type '"status"' is not assignable to parameter of type 'keyof StudentRow'.
+app/pay/[token]/page.tsx(23,15): error TS2339: Property 'status' does not exist on type 'never'.
+app/pay/[token]/page.tsx(23,44): error TS2339: Property 'status' does not exist on type 'never'.
+app/pay/[token]/page.tsx(28,22): error TS2339: Property 'status' does not exist on type 'never'.
+app/pay/[token]/page.tsx(31,22): error TS2339: Property 'status' does not exist on type 'never'.
+app/pay/[token]/page.tsx(40,33): error TS2339: Property 'org_id' does not exist on type 'never'.
+app/pay/[token]/page.tsx(41,76): error TS2339: Property 'org_id' does not exist on type 'never'.
+app/portal/parent/certificate/page.tsx(36,25): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+app/portal/parent/certificate/page.tsx(43,27): error TS2339: Property 'btw_packages' does not exist on type 'never'.
+app/portal/parent/certificate/page.tsx(44,54): error TS2339: Property 'total_hours_completed' does not exist on type 'never'.
+app/portal/parent/certificate/page.tsx(79,37): error TS2339: Property 'total_hours_completed' does not exist on type 'never'.
+app/portal/parent/certificate/page.tsx(80,49): error TS2339: Property 'total_hours_completed' does not exist on type 'never'.
+app/portal/parent/certificate/page.tsx(84,77): error TS2339: Property 'total_hours_completed' does not exist on type 'never'.
+app/portal/parent/layout.tsx(63,27): error TS2352: Conversion of type 'null' to type '{ students: { first_name: string; last_name: string; } | null; }' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+app/portal/parent/layout.tsx(63,127): error TS2352: Conversion of type 'null' to type '{ students: { first_name: string; last_name: string; } | null; }' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+app/portal/parent/page.tsx(48,27): error TS2339: Property 'btw_packages' does not exist on type 'never'.
+app/portal/parent/page.tsx(50,44): error TS2339: Property 'total_hours_completed' does not exist on type 'never'.
+app/portal/parent/page.tsx(54,11): error TS2352: Conversion of type 'null' to type '{ students: { first_name: string; last_name: string; }; }' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+app/portal/parent/page.tsx(54,104): error TS2352: Conversion of type 'null' to type '{ students: { first_name: string; last_name: string; }; }' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+app/portal/parent/page.tsx(78,56): error TS2339: Property 'total_hours_completed' does not exist on type 'never'.
+app/portal/parent/page.tsx(82,65): error TS2339: Property 'status' does not exist on type 'never'.
+app/portal/student/certificate/page.tsx(19,19): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+app/portal/student/certificate/page.tsx(36,25): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+app/portal/student/certificate/page.tsx(43,27): error TS2339: Property 'btw_packages' does not exist on type 'never'.
+app/portal/student/certificate/page.tsx(44,54): error TS2339: Property 'total_hours_completed' does not exist on type 'never'.
+app/portal/student/certificate/page.tsx(104,33): error TS2339: Property 'total_hours_completed' does not exist on type 'never'.
+app/portal/student/certificate/page.tsx(107,45): error TS2339: Property 'total_hours_completed' does not exist on type 'never'.
+app/portal/student/certificate/page.tsx(114,70): error TS2339: Property 'total_hours_completed' does not exist on type 'never'.
+app/portal/student/certificate/page.tsx(119,61): error TS2339: Property 'total_hours_completed' does not exist on type 'never'.
+app/portal/student/invoices/page.tsx(20,19): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+app/portal/student/page.tsx(24,19): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+app/portal/student/page.tsx(49,27): error TS2339: Property 'btw_packages' does not exist on type 'never'.
+app/portal/student/page.tsx(51,44): error TS2339: Property 'total_hours_completed' does not exist on type 'never'.
+app/portal/student/page.tsx(79,56): error TS2339: Property 'total_hours_completed' does not exist on type 'never'.
+app/portal/student/page.tsx(83,65): error TS2339: Property 'status' does not exist on type 'never'.
+app/portal/student/schedule/page.tsx(19,19): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+app/portal/student/sessions/page.tsx(19,19): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+components/billing/package-form.tsx(4,39): error TS2307: Cannot find module '../actions' or its corresponding type declarations.
+components/settings/school-form.tsx(12,36): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(action: (state: { error: string; success?: undefined; } | { success: boolean; error?: undefined; }) => { error: string; success?: undefined; } | { success: boolean; error?: undefined; } | Promise<{ error: string; success?: undefined; } | { ...; }>, initialState: { ...; } | { ...; }, permalink?: string | undefined): [state: ...]', gave the following error.
+    Argument of type '(_prev: { error?: string | undefined; success?: boolean | undefined; }, formData: FormData) => Promise<{ error: string; success?: undefined; } | { success: boolean; error?: undefined; }>' is not assignable to parameter of type '(state: { error: string; success?: undefined; } | { success: boolean; error?: undefined; }) => { error: string; success?: undefined; } | { success: boolean; error?: undefined; } | Promise<{ error: string; success?: undefined; } | { ...; }>'.
+      Target signature provides too few arguments. Expected 2 or more, but got 1.
+  Overload 2 of 2, '(action: (state: { error: string; success?: undefined; } | { success: boolean; error?: undefined; }, payload: FormData) => { error: string; success?: undefined; } | { success: boolean; error?: undefined; } | Promise<...>, initialState: { ...; } | { ...; }, permalink?: string | undefined): [state: ...]', gave the following error.
+    Argument of type '{}' is not assignable to parameter of type '{ error: string; success?: undefined; } | { success: boolean; error?: undefined; }'.
+components/students/enroll-form.tsx(7,31): error TS2307: Cannot find module './actions' or its corresponding type declarations.
+components/students/enroll-form.tsx(188,21): error TS2322: Type '{ children: Element; asChild: true; variant: "outline"; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+  Property 'asChild' does not exist on type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+lib/stripe.ts(10,50): error TS2322: Type '"2024-06-20"' is not assignable to type '"2026-04-22.dahlia"'.

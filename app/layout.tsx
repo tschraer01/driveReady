@@ -11,6 +11,12 @@ const fontMono = Geist_Mono({
   variable: "--font-mono",
 })
 
+export const metadata = {
+  title: "DriveReady",
+  description: "Driving school management platform",
+  manifest: "/manifest.json",
+}
+
 export default function RootLayout({
   children,
 }: Readonly<{
